@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>e-Module Smart Circle 1</title>
+  <meta name="description" content="E-modul interaktif Smart Circle 1 dengan kuiz dan Info Perubatan untuk pelajar perubatan.">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a href="#/" class="brand" aria-label="Laman utama">
+      <img src="icons/icon-192.png" alt="" width="32" height="32">
+      <span>e-Module <b>Smart Circle 1</b></span>
+    </a>
+    <nav class="topnav">
+      <a href="#/" data-nav="home">Modul</a>
+      <a href="#/papan" data-nav="papan">Papan Markah</a>
+      <a href="#/profil" data-nav="profil">Profil</a>
+    </nav>
+    <button id="installBtn" class="btn btn-sm btn-ghost" hidden>⬇ Pasang</button>
+  </header>
+
+  <div id="netStatus" class="net-status" hidden></div>
+  <main id="app" tabindex="-1"></main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/content-1.js"></script>
+  <script src="js/content-2.js"></script>
+  <script src="js/content-3.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
